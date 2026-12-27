@@ -1,4 +1,4 @@
-# AI VentSync for Android
+# AI VentSync for Android and iPhone
 
 Ventilator calculators, blood gas interpretation and waveform analysis.
 
